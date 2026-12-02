@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 162" role="img" aria-labelledby="t d">
+<title id="t">Commands and their real output</title>
+<desc id="d">The check of every claim in claims.json, with the output it printed.</desc>
+<defs>
+  <filter id="glow" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur stdDeviation="1.7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".28"/></pattern>
+  <radialGradient id="tube" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></radialGradient>
+  <style>@keyframes l0{0%,1.00%{opacity:0}1.30%,98%{opacity:1}100%{opacity:0}}.l0{animation:l0 30.0s linear infinite}@keyframes l1{0%,1.43%{opacity:0}1.73%,98%{opacity:1}100%{opacity:0}}.l1{animation:l1 30.0s linear infinite}@keyframes l2{0%,1.87%{opacity:0}2.17%,98%{opacity:1}100%{opacity:0}}.l2{animation:l2 30.0s linear infinite}@keyframes l3{0%,2.30%{opacity:0}2.60%,98%{opacity:1}100%{opacity:0}}.l3{animation:l3 30.0s linear infinite}@keyframes l4{0%,2.73%{opacity:0}3.03%,98%{opacity:1}100%{opacity:0}}.l4{animation:l4 30.0s linear infinite}@keyframes l5{0%,3.17%{opacity:0}3.47%,98%{opacity:1}100%{opacity:0}}.l5{animation:l5 30.0s linear infinite}@media (prefers-reduced-motion: reduce){text{animation:none!important;opacity:1}}</style>
+</defs>
+<rect x="1" y="1" width="878" height="160" rx="14" fill="#120b02" stroke="#3a2608"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.07" fill="#ffb454" filter="url(#glow)"><text class="l0" x="30" y="44.0" xml:space="preserve">$ python3 check.py --online</text><text class="l1" x="30" y="60.1" xml:space="preserve">checked 2026-12-02 16:20 UTC</text><text class="l2" x="30" y="76.2" xml:space="preserve">ok   200 example[0] https://docs.python.org/3/library/json.html</text><text class="l3" x="30" y="92.3" xml:space="preserve">ok   200 example[1] https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows</text><text class="l4" x="30" y="108.4" xml:space="preserve">claims: 4  public=2  on_request=1  pending=1</text><text class="l5" x="30" y="124.5" xml:space="preserve">RESULT: ok</text></g>
+<rect x="1" y="1" width="878" height="160" rx="14" fill="url(#scan)"/><rect x="1" y="1" width="878" height="160" rx="14" fill="url(#tube)"/>
+</svg>

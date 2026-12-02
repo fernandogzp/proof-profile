@@ -1,0 +1,43 @@
+# Run the commands in terminal.py and redraw the terminal picture with what came back.
+# If the check fails, the picture shows the failure and this job goes red.
+name: check
+
+on:
+  workflow_dispatch:
+  # Uncomment to run every day:
+  # schedule:
+  #   - cron: "17 9 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Run the commands and draw their output
+        id: draw
+        run: python3 terminal.py
+
+      - name: Commit the picture if it changed
+        run: |
+          git config user.name "$GITHUB_REPOSITORY_OWNER"
+          git config user.email "$GITHUB_REPOSITORY_OWNER_ID+$GITHUB_REPOSITORY_OWNER@users.noreply.github.com"
+          git add assets/terminal.svg
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "Update terminal output"
+            git push
+          fi
+
+      - name: Go red if the check failed
+        if: steps.draw.outputs.check_rc != '0'
+        run: exit 1

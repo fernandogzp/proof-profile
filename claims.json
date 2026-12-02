@@ -1,0 +1,33 @@
+{
+  "about": "Example claims, so the check has something real to open. Replace them with your own. status is one of: public (a URL anyone can open), on_request (real and private; 'show' says what you can show), pending (not public yet; 'note' says why).",
+  "example": [
+    {
+      "text": "Python ships a JSON module in its standard library.",
+      "proof": {
+        "status": "public",
+        "url": "https://docs.python.org/3/library/json.html"
+      }
+    },
+    {
+      "text": "GitHub can run a workflow on a schedule.",
+      "proof": {
+        "status": "public",
+        "url": "https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows"
+      }
+    },
+    {
+      "text": "An example of a claim whose proof is private.",
+      "proof": {
+        "status": "on_request",
+        "show": "say here what you can show, and how"
+      }
+    },
+    {
+      "text": "An example of a claim that cannot be public yet.",
+      "proof": {
+        "status": "pending",
+        "note": "say here why, and what will make it public"
+      }
+    }
+  ]
+}
