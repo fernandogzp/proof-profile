@@ -85,8 +85,9 @@ check.
   asks for an `as_of` date. It can miss a number written in words and flag a number that is not a measurement.
 - **Some sites refuse automated requests.** A page that answers 403 to a script fails the check even though
   a browser can open it.
-- **The workflow has not run on GitHub yet.** It was written and read, and `terminal.py` was run by hand.
-  If the check fails there, the picture is redrawn with the failure and the job goes red.
+- **The workflow has run once on GitHub, started by hand.** It redrew the picture and committed it as the
+  repository owner. The daily schedule is commented out here and has not been exercised in this repository. If
+  the check fails, the picture is redrawn with the failure and the job goes red; that path has not happened yet.
 
 ## Licence
 
