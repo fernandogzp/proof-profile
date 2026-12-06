@@ -24,6 +24,7 @@ A claim with no proof at all fails the check. A number without the date it was m
 | `table.py` | Prints the claims as a Markdown table for your README. |
 | `terminal.py` | Runs the check and draws its output as `assets/terminal.svg`. |
 | `.github/workflows/check.yml` | Runs `terminal.py` and commits the new picture. By hand, or every day if you turn the schedule on. |
+| `.github/workflows/ci.yml` | Lints the scripts and runs `check.py` and `mutation.py` on every push. |
 
 Everything is Python's standard library. There is nothing to install.
 
